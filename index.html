@@ -549,6 +549,63 @@ img,video,svg{display:block;max-width:100%}
 .vis .pix[data-pixel=phone]{width:76px}
 .blocks .blk b{white-space:nowrap}
 #pablocks .blk b{white-space:normal;text-align:center;height:auto;min-height:52px;padding:8px 12px}
+
+.bub.r.bg-yellow,.bub.r.bg-green,.bub.r.bg-pink,.bub.r.bg-beige{color:var(--dark)}
+.bub.r.bg-orange,.bub.r.bg-blue{color:var(--beige)}
+.bub.r.bg-orange .say{border-color:var(--beige)}
+.bub.r.bg-yellow .ru,.bub.r.bg-green .ru{color:var(--dark)}
+.bub.r.bg-orange .ru{color:var(--beige)}
+.ba{display:grid;gap:12px;margin-top:14px}
+@media(min-width:900px){.ba{grid-template-columns:1fr 1fr}}
+.bacard{border-radius:var(--r);padding:20px}
+.bacard.bg-green{color:var(--dark)}
+.bacard.bg-green .bub.l{background:#1d1d1d;color:var(--ink)}
+.bahead{display:flex;align-items:center;gap:12px}
+.bahead b{font-size:18px;font-weight:650;line-height:1.2}
+.bacard .bub{max-width:94%}
+.plan{min-height:0;padding:22px;margin-top:14px}
+.planhead{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:18px}
+.planhead .vsw{margin:0}
+.wkwrap{position:relative}
+.wkline{position:absolute;left:31px;top:22px;bottom:22px;width:3px;background:var(--yellow);transform-origin:top;border-radius:2px;opacity:.7}
+.wks{list-style:none;margin:0;padding:0;display:grid;gap:8px;position:relative}
+.wks li{display:grid;grid-template-columns:44px 1fr auto;gap:4px 14px;align-items:center;background:var(--bg);border-radius:18px;padding:10px 14px 10px 10px;transition:background-color .2s,transform .2s}
+.wks li:hover{background:var(--card2);transform:translateX(4px)}
+.wd{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;color:var(--dark);position:relative;z-index:1}
+.wd .ic{width:20px;height:20px}
+.wks b{display:block;font-weight:650;font-size:15.5px;line-height:1.25}
+.wks small{display:block;color:var(--mut);font-size:13px;line-height:1.3;margin-top:2px}
+.wdate{font-weight:700;font-size:14.5px;color:var(--yellow);white-space:nowrap;text-align:right}
+.wks li.fin{background:var(--green);color:var(--dark)}
+.wks li.fin small{color:var(--dark);opacity:.75}
+.wks li.fin .wdate{color:var(--dark)}
+@media(max-width:560px){.wks li{grid-template-columns:44px 1fr}.wdate{grid-column:2;text-align:left;font-size:13.5px}}
+.planfoot{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:space-between;margin-top:18px}
+.planfoot p{flex:1 1 320px;font-size:16px;line-height:1.45}
+.planfoot b{color:var(--yellow)}
+.chain{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+@media(min-width:700px){.chain{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.chain{grid-template-columns:repeat(5,1fr)}.chain.c4{grid-template-columns:repeat(4,1fr)}}
+.chain .stp{min-height:0;padding:16px;flex-direction:row;align-items:flex-start}
+@media(min-width:1100px){.chain .stp{flex-direction:column;align-items:flex-start}}
+.chain .sn .ic{width:20px;height:20px}
+.scenes{display:grid;gap:10px;margin-top:14px}
+@media(min-width:700px){.scenes{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){.scenes{grid-template-columns:repeat(3,1fr)}}
+.scn{min-height:0;padding:18px}
+.scn .ex .tr{font-size:16px;margin:0}
+.scn .ex .ru{margin:2px 0 0}
+.phones{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:14px}
+@media(min-width:700px){.phones{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1100px){.phones{grid-template-columns:repeat(6,1fr)}}
+.phn{margin:0;transition:transform .25s}
+.phn:hover{transform:translateY(-6px) rotate(-1deg)}
+.phn img{width:100%;height:auto;aspect-ratio:600/1100;object-fit:cover;object-position:top;display:block;border-radius:24px;border:5px solid #111;background:#fff}
+.phn figcaption{font-size:13px;color:var(--mut);line-height:1.35;margin-top:8px;text-align:center}
+.finale{border-radius:var(--r);padding:34px 24px;margin-top:28px;color:var(--dark);text-align:center}
+.finale .fq{font-size:clamp(40px,9vw,84px);font-weight:600;letter-spacing:-.04em;line-height:1;margin:0 0 14px;transform:rotate(-2deg)}
+.finale .fr{font-size:clamp(17px,2.4vw,21px);line-height:1.45;max-width:760px;margin:0 auto 20px}
+.finale .btnrow{justify-content:center}
 </style>
 
 </head>
@@ -604,6 +661,8 @@ img,video,svg{display:block;max-width:100%}
   <symbol id="i-tv" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M8 21h8M9 2l3 4 3-4"/></symbol>
   <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
   <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v11h14V9M10 13h4"/></symbol>
+  <symbol id="i-pill" viewBox="0 0 24 24"><rect x="2.5" y="8.5" width="19" height="7" rx="3.5" transform="rotate(-40 12 12)"/><path d="M9.2 8.7l5.6 6.6"/></symbol>
+  <symbol id="i-medic" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 7.5v9M7.5 12h9"/></symbol>
   <symbol id="i-robot" viewBox="0 0 24 24"><rect x="5" y="8" width="14" height="11" rx="3"/><path d="M12 4v4M9 13h.01M15 13h.01M9.5 16.5h5M2.5 12.5v3M21.5 12.5v3"/></symbol>
 </svg>
 <div class="progress" aria-hidden="true"><i id="prog"></i></div>
@@ -1086,7 +1145,7 @@ img,video,svg{display:block;max-width:100%}
 <section class="sec ad" id="ad" data-title="Платформа">
   <div class="wrap">
     <h2 class="h2">Вот так разобрана <span class="c-yellow">одна тема.</span> В Dias English <span class="c-pink">так разобраны все</span></h2>
-    <p class="lead">Я собрал Dias English: курс-платформу в Notion от A0 до C1. Дорожная карта по уровням, гайды по темам, словарь Lexika, практика с ИИ в Gemini и трекер привычек.</p>
+    <p class="lead">Я собрал Dias English: курс-платформу в Notion от A0 до C1. Дорожная карта по неделям, гайды по темам, словарь Lexika, сценки для разговора с ИИ в Gemini и трекер привычек. Один раз платишь 30 €, и всё это твоё навсегда.</p>
     <div class="btnrow" style="margin:6px 0 4px">
       <a class="btn pink" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener"><svg class="ic"><use href="#i-cart"/></svg>Купить доступ · 30 €</a>
       <a class="btn ghost" href="#shots"><svg class="ic"><use href="#i-eye"/></svg>Посмотреть, что внутри</a>
@@ -1096,11 +1155,64 @@ img,video,svg{display:block;max-width:100%}
       <p>Столько ты на этой теме. На платформе 210+ гайдов по грамматике и 170+ по лексике. В твоём темпе это <b id="adHours">около часа</b> разборов, и все уже разложены по порядку на карте.</p>
     </div>
 
+    <!-- before / after -->
+    <h3 class="h3">Помнишь кофейню из начала?</h3>
+    <p class="mut">Та же кофейня, тот же бариста. Разница в одном: рот уже пробовал.</p>
+    <div class="ba">
+      <div class="bacard card">
+        <div class="bahead"><span class="sn bg-orange"><svg class="ic"><use href="#i-x"/></svg></span><b>Шесть лет учебника</b></div>
+        <div class="chat" style="margin:14px 0 0">
+          <div class="bub l"><span class="who">бариста</span><button class="say" data-say="Hi, what can I get you?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="en" style="margin:0">Hi, what can I get you?</p><span class="ru">Привет, что вам?</span></div>
+          <div class="bub r bg-orange"><span class="who">ты</span><button class="say" data-say="I want... coffee." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="en" style="margin:0">Uh... I want... coffee.</p><span class="ru" style="opacity:.8">Э-э-э… я хочу… кофе.</span></div>
+          <div class="bub l"><span class="who">бариста</span><button class="say" data-say="Sure, which one?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="en" style="margin:0">Sure, which one?</p><span class="ru">Конечно, какой?</span></div>
+          <div class="bub r bg-orange"><span class="who">ты</span><p class="tr" style="margin:0;grid-column:1/-1">*показываешь пальцем*</p></div>
+        </div>
+      </div>
+      <div class="bacard bg-green grain">
+        <div class="bahead"><span class="sn" style="background:#1d1d1d"><svg class="ic" style="color:#9FC750"><use href="#i-check"/></svg></span><b>Карта и практика каждый день</b></div>
+        <div class="chat" style="margin:14px 0 0">
+          <div class="bub l"><span class="who">бариста</span><button class="say" data-say="Hi, what can I get you?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="en" style="margin:0">Hi, what can I get you?</p><span class="ru">Привет, что вам?</span></div>
+          <div class="bub r bg-yellow"><span class="who">ты</span><button class="say" data-say="Hi! Can I get a cappuccino to go, please?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="en" style="margin:0">Hi! Can I get a cappuccino to go, please?</p><span class="ru" style="opacity:.8">Привет! Можно капучино с собой?</span></div>
+          <div class="bub l"><span class="who">бариста</span><button class="say" data-say="Sure. Anything else?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="en" style="margin:0">Sure. Anything else?</p><span class="ru">Конечно. Что-то ещё?</span></div>
+          <div class="bub r bg-yellow"><span class="who">ты</span><button class="say" data-say="No, that's it, thanks. Have a good one!" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><p class="tr" lang="en" style="margin:0">No, that's it, thanks. Have a good one!</p><span class="ru" style="opacity:.8">Нет, это всё, спасибо. Хорошего дня!</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="mut" style="margin-top:12px">Вторая сценка получается, когда касса и кафе из Gemini уже десяток раз проговорены вслух.</p>
+
     <h3 class="h3">Две вещи, которые мешают заговорить</h3>
     <div class="grid2">
-      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">"Понимаю, а сказать не могу"</span><span class="pc">Сериал с субтитрами смотришь спокойно. А в разговоре собираешь фразу так долго, что собеседник уже ушёл.</span><span class="pc more">В каждом уровне есть практика с ИИ в Gemini: магазин, касса, аптека, врач. Сценка, где отвечаешь сам и вслух. А карта советует раз в неделю говорить с живым собеседником.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">"Понимаю, а сказать не могу"</span><span class="pc">Сериал с субтитрами смотришь спокойно. А в разговоре собираешь фразу так долго, что собеседник уже ушёл.</span><span class="pc more">В каждом уровне есть сценки с ИИ в Gemini: магазин, касса, возврат товара, аптека, больница. Ты отвечаешь сам и вслух. А карта советует раз в неделю говорить с живым собеседником.</span></button>
       <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">"Не знаю, что учить сегодня"</span><span class="pc">Десять приложений, три канала, ни одного плана. Неделю учишь всё, потом ничего.</span><span class="pc more">На каждый уровень своя дорожная карта: этапы по неделям и чек-лист на каждый этап. В конце тест: больше 60%, идёшь дальше. Карта рассчитана на 45-60 минут в день, 5 дней в неделю.</span></button>
     </div>
+
+    <!-- my plan -->
+    <h3 class="h3" id="myplan">Твой план, если начать сегодня</h3>
+    <p class="mut">Даты считает дорожная карта A0-A1: база A0 за 6 недель, A1 примерно за 16. Начало ставлю на сегодня.</p>
+    <div class="plan card">
+      <div class="planhead">
+        <div class="vsw" id="tempo" role="group" aria-label="Сколько заниматься в день">
+          <button aria-pressed="true" data-k="1">45-60 минут в день</button>
+          <button aria-pressed="false" data-k="1.75">30 минут в день</button>
+        </div>
+        <p class="mut" id="tempoNote" style="margin:0">5 дней в неделю, плюс день практики и день отдыха.</p>
+      </div>
+      <div class="wkwrap"><span class="wkline" id="wkline" aria-hidden="true"></span><ol class="wks" id="wks">
+        <li data-w="0"><span class="wd bg-beige"><svg class="ic"><use href="#i-flag"/></svg></span><div><b>Старт: тест на уровень</b><small>Этап 0, 1-3 дня</small></div><time class="wdate">сегодня</time></li>
+        <li data-w="2"><span class="wd bg-yellow">1-2</span><div><b>Звуки, местоимения и to be</b><small>Первые фразы о себе</small></div><time class="wdate"></time></li>
+        <li data-w="6"><span class="wd bg-yellow">3-6</span><div><b>База A0 готова</b><small>Звуки и первые фразы</small></div><time class="wdate"></time></li>
+        <li data-w="8"><span class="wd bg-pink">7-8</span><div><b>Существительные, артикли, покупки</b><small>Тот самый магазин и кафе</small></div><time class="wdate"></time></li>
+        <li data-w="10"><span class="wd bg-pink">9-10</span><div><b>Present Simple и Present Continuous</b><small>Рассказать, что делаешь и как живёшь</small></div><time class="wdate"></time></li>
+        <li data-w="12"><span class="wd bg-pink">11-12</span><div><b>Вопросы, can и вежливые просьбы</b><small>Can I get…? Could you…?</small></div><time class="wdate"></time></li>
+        <li data-w="14"><span class="wd bg-pink">13-14</span><div><b>Прошлое, будущее и путешествия</b><small>Рассказать про выходные и спросить дорогу</small></div><time class="wdate"></time></li>
+        <li data-w="16" class="fin"><span class="wd bg-green"><svg class="ic"><use href="#i-trophy"/></svg></span><div><b>Финиш A1</b><small>Описания, здоровье, деньги</small></div><time class="wdate"></time></li>
+      </ol></div>
+      <div class="planfoot">
+        <p style="margin:0"><b>A1 будет <span id="planEnd">через 16 недель</span>.</b> Эта дата наступит в любом случае. Вопрос только, с каким английским ты её встретишь.</p>
+        <a class="btn pink" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener"><svg class="ic"><use href="#i-cart"/></svg>Начать сегодня · 30 €</a>
+      </div>
+    </div>
+    <p class="mut" style="margin-top:10px">Уже есть база? Тогда карта A2-B1 или B2-C1. Они входят в ту же покупку.</p>
 
     <h3 class="h3">Для кого это</h3>
     <div class="grid2" id="personas">
@@ -1117,38 +1229,84 @@ img,video,svg{display:block;max-width:100%}
       <div class="fact bg-yellow grain"><div class="top3"><span class="num" style="color:inherit">/02</span><svg class="ic"><use href="#i-bubble"/></svg></div><span class="n"><span class="count" data-to="170">170</span>+</span><b>гайдов по лексике</b><small>Словарь Lexika с озвучкой и проверкой от ИИ.</small></div>
       <div class="fact bg-green grain"><div class="top3"><span class="num" style="color:inherit">/03</span><svg class="ic"><use href="#i-archive"/></svg></div><span class="n"><span class="count" data-to="700">700</span>+</span><b>материалов в архиве</b><small>Книги, фильмы, аудио, экзамены.</small></div>
       <div class="fact bg-blue grain"><div class="top3"><span class="num" style="color:inherit">/04</span><svg class="ic"><use href="#i-route"/></svg></div><span class="n count" data-to="3">3</span><b>дорожные карты</b><small>A0-A1, A2-B1 и B2-C1. Этапы по неделям.</small></div>
-      <div class="fact bg-orange grain"><div class="top3"><span class="num" style="color:inherit">/05</span><svg class="ic"><use href="#i-robot"/></svg></div><span class="n" style="font-size:clamp(40px,10vw,56px)">Gemini</span><b>практика с ИИ</b><small>Ситуации для разговора: магазин, касса, аптека, врач.</small></div>
-      <div class="fact bg-beige grain"><div class="top3"><span class="num" style="color:inherit">/06</span><svg class="ic"><use href="#i-check"/></svg></div><span class="n" style="font-size:clamp(40px,10vw,56px)">трекер</span><b>и привычки</b><small>Минуты на грамматику, лексику и чтение, отметки по дням.</small></div>
+      <div class="fact bg-orange grain"><div class="top3"><span class="num" style="color:inherit">/05</span><svg class="ic"><use href="#i-robot"/></svg></div><span class="n" style="font-size:clamp(40px,10vw,56px)">Gemini</span><b>сценки с ИИ</b><small>Магазин, касса, возврат товара, доставка, аптека, больница.</small></div>
+      <div class="fact bg-beige grain"><div class="top3"><span class="num" style="color:inherit">/06</span><svg class="ic"><use href="#i-check"/></svg></div><span class="n" style="font-size:clamp(40px,10vw,56px)">трекер</span><b>и привычки</b><small>Минуты на каждый навык, прогресс за день, неделю, месяц и квартал.</small></div>
+    </div>
+
+    <!-- one topic -->
+    <h3 class="h3">Как устроена каждая тема</h3>
+    <p class="mut">В курсе все темы собраны одинаково. Открыл и сразу понятно, что делать.</p>
+    <ol class="chain">
+      <li class="stp card hov"><span class="sn bg-yellow">1</span><div><b>Объяснение простым языком</b><small>Правило и таблицы с примерами</small></div></li>
+      <li class="stp card hov"><span class="sn bg-pink">2</span><div><b>Видео по теме</b><small>Чтобы правило легло на слух</small></div></li>
+      <li class="stp card hov"><span class="sn bg-blue">3</span><div><b>Упражнения</b><small>Поставить в форму, сделать вопрос, найти ошибку, перевести</small></div></li>
+      <li class="stp card hov"><span class="sn bg-green">4</span><div><b>Ответы с разбором</b><small>Видно, где ошибся и почему</small></div></li>
+      <li class="stp card hov"><span class="sn bg-orange">5</span><div><b>Сценка в Gemini</b><small>Там, где тема пригодится в жизни</small></div></li>
+    </ol>
+
+    <!-- gemini scenes -->
+    <h3 class="h3">Сценки, где ты говоришь вслух</h3>
+    <p class="mut">В разделе Gemini ситуации из жизни. ИИ играет продавца, кассира или врача, ты отвечаешь. Фразы ниже для примера, нажми и послушай.</p>
+    <div class="scenes">
+      <div class="scn card hov"><span class="ic-row bg-yellow"><svg class="ic"><use href="#i-cart"/></svg></span><b class="t3">В магазине</b><div class="ex" style="border:none;padding:0"><button class="say" data-say="Excuse me, do you have this in a smaller size?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="en">Do you have this in a smaller size?</p><p class="ru">Есть размер поменьше?</p></div></div></div>
+      <div class="scn card hov"><span class="ic-row bg-pink"><svg class="ic"><use href="#i-card"/></svg></span><b class="t3">На кассе</b><div class="ex" style="border:none;padding:0"><button class="say" data-say="Can I pay by card?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="en">Can I pay by card?</p><p class="ru">Можно картой?</p></div></div></div>
+      <div class="scn card hov"><span class="ic-row bg-green"><svg class="ic"><use href="#i-refresh"/></svg></span><b class="t3">Возврат и жалоба</b><div class="ex" style="border:none;padding:0"><button class="say" data-say="I'd like to return this. It doesn't work." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="en">I'd like to return this. It doesn't work.</p><p class="ru">Хочу вернуть. Не работает.</p></div></div></div>
+      <div class="scn card hov"><span class="ic-row bg-blue"><svg class="ic" style="color:#F7EEDF"><use href="#i-gift"/></svg></span><b class="t3">Заказ и доставка</b><div class="ex" style="border:none;padding:0"><button class="say" data-say="My order hasn't arrived yet." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="en">My order hasn't arrived yet.</p><p class="ru">Мой заказ ещё не пришёл.</p></div></div></div>
+      <div class="scn card hov"><span class="ic-row bg-orange"><svg class="ic" style="color:#F7EEDF"><use href="#i-pill"/></svg></span><b class="t3">Аптека</b><div class="ex" style="border:none;padding:0"><button class="say" data-say="Do you have something for a sore throat?" aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="en">Do you have something for a sore throat?</p><p class="ru">Есть что-нибудь от боли в горле?</p></div></div></div>
+      <div class="scn card hov"><span class="ic-row bg-beige"><svg class="ic"><use href="#i-medic"/></svg></span><b class="t3">Больница</b><div class="ex" style="border:none;padding:0"><button class="say" data-say="I've had a headache since yesterday." aria-label="Озвучить"><svg class="ic"><use href="#i-speaker"/></svg></button><div><p class="tr" lang="en">I've had a headache since yesterday.</p><p class="ru">Голова болит со вчерашнего дня.</p></div></div></div>
     </div>
 
     <h3 class="h3" id="shots">Как курс выглядит внутри</h3>
-    <p class="mut">Настоящие скриншоты платформы.</p>
+    <p class="mut">Настоящие скриншоты платформы с ноутбука.</p>
     <div class="shots">
       <figure class="shot big hov"><img src="media/n-a0-gemini-desktop-hero.webp" width="1100" height="688" loading="lazy" alt="Страница Gemini в Dias English: ситуации для разговора с ИИ"><figcaption><b>Gemini: практика разговора</b>Ситуации для разговора с ИИ: магазин, касса, аптека, врач. Ровно то, о чём этот гайд.</figcaption></figure>
-      <figure class="shot hov"><img src="media/n-a0-roadmap-desktop-hero.webp" width="1100" height="688" loading="lazy" alt="Дорожная карта A0-A1 в Dias English"><figcaption><b>Дорожная карта A0-A1</b>Этапы по неделям, чек-лист на каждый этап, тест в конце.</figcaption></figure>
-      <figure class="shot hov"><img src="media/n-a0-lexika-desktop-hero.webp" width="1100" height="688" loading="lazy" alt="Словарь Lexika в Dias English"><figcaption><b>Lexika</b>Слова по темам с картинками: работа, еда, погода, покупки, путешествия.</figcaption></figure>
+      <figure class="shot hov"><img src="media/n-a0-roadmap-desktop-hero.webp" width="1100" height="688" loading="lazy" alt="Дорожная карта A0-A1 в Dias English"><figcaption><b>Дорожная карта A0-A1</b>Для кого уровень, к чему придёшь и сколько заниматься в день.</figcaption></figure>
       <figure class="shot hov"><img src="media/n-a0-tobe-desktop-hero.webp" width="1100" height="688" loading="lazy" alt="Тема грамматики: глагол to be в Dias English"><figcaption><b>Тема грамматики</b>Глагол to be в настоящем времени, разбор по шагам.</figcaption></figure>
+      <figure class="shot hov"><img src="media/n-exercises.webp" width="1100" height="687" loading="lazy" alt="Упражнения к теме Past Simple в Dias English"><figcaption><b>Упражнения</b>Сделать отрицание и вопрос, найти ошибку, перевести.</figcaption></figure>
+      <figure class="shot hov"><img src="media/n-a0-lexika-desktop-hero.webp" width="1100" height="688" loading="lazy" alt="Словарь Lexika в Dias English"><figcaption><b>Lexika</b>Слова по темам с картинками: работа, еда, погода, покупки, путешествия.</figcaption></figure>
+      <figure class="shot hov"><img src="media/n-tracker.webp" width="1100" height="687" loading="lazy" alt="Трекер в Dias English: круговая диаграмма минут, заметки и таймер"><figcaption><b>Трекер</b>Записываешь минуты на каждый навык, диаграмма показывает, чего мало. Рядом заметки и таймер.</figcaption></figure>
+      <figure class="shot hov"><img src="media/n-a0-grammar-desktop-hero.webp" width="1100" height="688" loading="lazy" alt="Список тем грамматики A0 в Dias English"><figcaption><b>Грамматика A0</b>Темы в том порядке, в котором их стоит учить.</figcaption></figure>
       <figure class="shot hov"><img src="media/n-a2-hub-desktop-hero.webp" width="1100" height="688" loading="lazy" alt="Главная уровня A2-B1 в Dias English"><figcaption><b>Главная уровня A2-B1</b>Навигация по разделам, подборка ресурсов и таймер.</figcaption></figure>
       <figure class="shot hov"><img src="media/n-b2-hub-desktop-hero.webp" width="1100" height="688" loading="lazy" alt="Главная уровня B2-C1 в Dias English"><figcaption><b>Главная уровня B2-C1</b>Учёба, работа и споры на английском.</figcaption></figure>
     </div>
-    <figure class="vid" style="margin:12px 0 0"><video muted loop playsinline preload="none" poster="media/n-desktop.jpg" data-src="media/n-desktop.mp4" aria-label="Запись экрана: листаю дорожную карту A0-A1"></video><p>Запись экрана: листаю дорожную карту A0-A1</p></figure>
+
+    <h3 class="h3">И с телефона</h3>
+    <p class="mut">Это Notion, поэтому всё открывается в приложении. Можно заниматься в метро или в очереди за тем самым кофе.</p>
+    <div class="phones">
+      <figure class="phn hov"><img src="media/m-topic.webp" width="600" height="1299" loading="lazy" alt="Тема про вопросы в Dias English на телефоне"><figcaption>Тема про вопросы, та же, что в конструкторе выше</figcaption></figure>
+      <figure class="phn hov"><img src="media/m-roadmap.webp" width="540" height="1168" loading="lazy" alt="Дорожная карта A0-A1 на телефоне"><figcaption>Дорожная карта: этапы по неделям</figcaption></figure>
+      <figure class="phn hov"><img src="media/m-gemini.webp" width="600" height="1299" loading="lazy" alt="Сценки Gemini на телефоне: на кассе, возврат товара, заказ онлайн"><figcaption>Сценки в Gemini</figcaption></figure>
+      <figure class="phn hov"><img src="media/m-res.webp" width="600" height="1299" loading="lazy" alt="Подборка ресурсов на телефоне: мультфильмы, YouTube, приложения, подкасты"><figcaption>Мультфильмы, YouTube, приложения, подкасты</figcaption></figure>
+      <figure class="phn hov"><img src="media/m-home.webp" width="600" height="1299" loading="lazy" alt="Главная уровня A2-B1 на телефоне с навигацией и часами"><figcaption>Главная уровня и навигация</figcaption></figure>
+      <figure class="phn hov"><img src="media/m-tracker.webp" width="600" height="1299" loading="lazy" alt="Прогресс B2-C1 на телефоне: шкалы дня, недели, месяца и квартала"><figcaption>Прогресс за день, неделю, месяц, квартал</figcaption></figure>
+    </div>
+    <figure class="vid" style="margin:16px 0 0"><video muted loop playsinline preload="none" poster="media/n-desktop.jpg" data-src="media/n-desktop.mp4" aria-label="Запись экрана: листаю дорожную карту A0-A1"></video><p>Запись экрана: листаю дорожную карту A0-A1</p></figure>
 
     <h3 class="h3">Три уровня, одна покупка</h3>
     <div class="levels">
-      <div class="lv bg-yellow grain"><b class="lvn">A0-A1</b><p>С нуля до первых диалогов в магазине, кафе и аэропорту.</p><ul><li>Дорожная карта на 16 недель</li><li>Грамматика A0 и A1 по темам</li><li>Лексика и 200 первых слов</li><li>Ситуации с ИИ в Gemini</li><li>Тесты на уровень</li></ul></div>
-      <div class="lv bg-pink grain"><b class="lvn">A2-B1</b><p>Говоришь просто и хочешь говорить свободно, не подбирая слова.</p><ul><li>Дорожная карта A2-B1</li><li>Грамматика A2 и B1 по темам</li><li>Reading, Listening, Speaking, Writing</li><li>Трекер привычек и календарь</li><li>Ситуации с ИИ в Gemini</li></ul></div>
-      <div class="lv bg-blue grain"><b class="lvn">B2-C1</b><p>Учёба, работа и споры на английском.</p><ul><li>Дорожная карта B2-C1</li><li>Грамматика B2 и C1</li><li>Лексика продвинутого уровня</li><li>Четыре навыка отдельными страницами</li><li>Трекер и прогресс</li></ul></div>
+      <div class="lv bg-yellow grain"><b class="lvn">A0-A1</b><p>С нуля или почти с нуля.</p><ul><li>Дорожная карта: база A0 за 6 недель, A1 примерно за 16</li><li>Грамматика A0 и A1, от алфавита до Past Simple</li><li>Лексика и ситуации: магазин, кафе, аэропорт, врач</li><li>Тест на уровень и контрольные точки</li></ul></div>
+      <div class="lv bg-pink grain"><b class="lvn">A2-B1</b><p>Понимаешь, но говорить страшно.</p><ul><li>Грамматика A2 и B1 плюс своя дорожная карта</li><li>Разделы Reading, Listening, Speaking, Writing</li><li>Трекер привычек, календарь, прогресс-бар</li><li>Подборка ресурсов по уровню</li></ul></div>
+      <div class="lv bg-blue grain"><b class="lvn">B2-C1</b><p>Для учёбы и работы за границей.</p><ul><li>Разделы B2 и C1 с дорожной картой</li><li>Продвинутая лексика</li><li>Те же четыре навыка, трекеры и календарь</li><li>Поиск слова прямо на странице</li></ul></div>
     </div>
 
     <div class="author card">
       <figure class="photo" style="margin:0"><img src="media/dias-IMG_2056.webp" width="1100" height="825" loading="lazy" alt="Диас у окна с книгой в руках"><figcaption>Диас, студент Sapienza University of Rome</figcaption></figure>
       <div>
         <h3 class="h3" style="margin-top:0">Кто собрал курс</h3>
-        <p>Я Диас. Вырос в ауле Казыгурт, учился в НИШ, сейчас учусь в Sapienza в Риме.</p>
-        <p>Курс я собрал как карту, которой мне самому не хватало: что учить сегодня и что завтра. Всё лежит в Notion и открывается с телефона и ноутбука. Уровни идут по порядку, у каждого своя дорожная карта, гайды по темам и проверка в конце этапа.</p>
-        <div class="honest"><svg class="ic"><use href="#i-alert"/></svg><p style="margin:0"><b>Честно: преподавателя здесь нет.</b> Никто не позвонит и не спросит про домашку. Курс подойдёт тем, кому нужен понятный план. Для разговора карта советует раз в неделю живого собеседника или ИИ.</p></div>
+        <p>Я Диас. Вырос в ауле Казыгурт, учился в НИШ, сейчас учусь в Sapienza в Риме. Говорю на английском, итальянском и русском.</p>
+        <p>Курс я собрал как карту, которой мне самому не хватало: что учить сегодня и что завтра. Открываешь Notion и видишь, что делать. Уровни идут по порядку, у каждого своя дорожная карта, гайды по темам и проверка в конце этапа.</p>
+        <div class="honest"><svg class="ic"><use href="#i-alert"/></svg><p style="margin:0"><b>Честно: преподавателя здесь нет.</b> Никто не позвонит и не спросит про домашку. Зато никто и не отменит урок, а отстать от группы нельзя: группы нет. Для разговора карта советует раз в неделю живого собеседника или ИИ.</p></div>
       </div>
     </div>
+
+    <!-- after purchase -->
+    <h3 class="h3">Что будет сразу после оплаты</h3>
+    <ol class="chain c4">
+      <li class="stp card hov"><span class="sn bg-pink"><svg class="ic"><use href="#i-cart"/></svg></span><div><b>Оплачиваешь 30 €</b><small>На lava.top, по договору оферты</small></div></li>
+      <li class="stp card hov"><span class="sn bg-yellow"><svg class="ic"><use href="#i-phone"/></svg></span><div><b>Открываешь Notion</b><small>На телефоне или ноутбуке, хватает бесплатного</small></div></li>
+      <li class="stp card hov"><span class="sn bg-green"><svg class="ic"><use href="#i-flag"/></svg></span><div><b>Проходишь тест на уровень</b><small>Карта подскажет, с какого этапа начать</small></div></li>
+      <li class="stp card hov"><span class="sn bg-blue"><svg class="ic" style="color:#F7EEDF"><use href="#i-mic"/></svg></span><div><b>Первая сценка вслух</b><small>И первая отметка в трекере</small></div></li>
+    </ol>
 
     <div class="price bg-pink grain" style="margin-top:28px" id="price">
       <div>
@@ -1156,16 +1314,17 @@ img,video,svg{display:block;max-width:100%}
         <div class="big">30 €</div>
         <ul style="margin-top:16px">
           <li><svg class="ic"><use href="#i-check"/></svg>Один раз. Подписки нет</li>
-          <li><svg class="ic"><use href="#i-infinity"/></svg>Доступ навсегда ко всем уровням</li>
+          <li><svg class="ic"><use href="#i-infinity"/></svg>Доступ навсегда к A0-A1, A2-B1 и B2-C1</li>
           <li><svg class="ic"><use href="#i-layers"/></svg>Хватает бесплатного Notion</li>
         </ul>
       </div>
       <div>
         <div class="calc">
           <div><b>&lt; 8 ¢</b>за гайд: 30 € делим на 380+ гайдов</div>
-          <div><b>&lt; 5 ¢</b>за материал из архива на 700+</div>
+          <div><b>&lt; 40 ¢</b>за учебный день карты A0-A1: 16 недель по 5 дней</div>
         </div>
-        <div class="btnrow" style="margin-top:16px">
+        <p style="margin:12px 0 0;font-size:14.5px;font-weight:600">И это только первая карта из трёх.</p>
+        <div class="btnrow" style="margin-top:14px">
           <a class="btn dark" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener"><svg class="ic"><use href="#i-cart"/></svg>Купить доступ · 30 €</a>
         </div>
       </div>
@@ -1174,13 +1333,24 @@ img,video,svg{display:block;max-width:100%}
     <h3 class="h3">Вопросы</h3>
     <div class="grid2">
       <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Сколько стоит?</span><span class="pc">30 € один раз.</span><span class="pc more">Подписки нет. Доступ навсегда ко всем уровням от A0 до C1.</span></button>
-      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Нужно ли платить за Notion?</span><span class="pc">Нет.</span><span class="pc more">Хватает бесплатного Notion. Есть приложение для телефона и ноутбука.</span></button>
-      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">С какого уровня начать?</span><span class="pc">С теста.</span><span class="pc more">На карте A0-A1 первый шаг это тест на уровень. Если у тебя уверенный Elementary, карта подскажет перейти дальше.</span></button>
-      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Сколько времени в день?</span><span class="pc">45-60 минут.</span><span class="pc more">Карта рассчитана на 45-60 минут, 5 дней в неделю. Можно и по 30 минут, тогда сроки растянутся.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Я с нуля. Мне подойдёт?</span><span class="pc">Да.</span><span class="pc more">Начинаешь с A0-A1: алфавит, звуки, to be, первые фразы. Дорожная карта ведёт по неделям и говорит, что делать каждый день.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Я уже пробовал приложения и бросал</span><span class="pc">Здесь всё по порядку.</span><span class="pc more">Тема, видео, упражнение, ответы с разбором, а потом ситуация, где это пригодится. Не надо решать, что учить дальше: это видно на карте.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Notion это сложно?</span><span class="pc">Нет.</span><span class="pc more">Ничего настраивать не надо. Открываешь страницу и идёшь по навигации, как по сайту. Хватает бесплатного Notion, работает на телефоне и ноутбуке.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Сколько времени в день?</span><span class="pc">45-60 минут.</span><span class="pc more">Карта рассчитана на 45-60 минут, 5 дней в неделю. Если получается по 30 минут, сроки растянутся в полтора-два раза. Это нормально.</span></button>
       <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Есть ли преподаватель?</span><span class="pc">Нет.</span><span class="pc more">Это самостоятельная платформа. Для разговорной практики карта советует раз в неделю говорить с живым собеседником или с ИИ.</span></button>
-      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Всё официально?</span><span class="pc">Да.</span><span class="pc more">Оплата по договору оферты. Ссылка на договор есть на главной странице уровня.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">С какого уровня начать?</span><span class="pc">С теста.</span><span class="pc more">На карте A0-A1 первый шаг это тест на уровень. Если у тебя уверенный Elementary, карта подскажет перейти дальше.</span></button>
+      <button class="tgl" aria-expanded="false"><span class="sw"></span><span class="t4">Всё официально?</span><span class="pc">Да.</span><span class="pc more">Оплата на lava.top по договору оферты. Ссылка на договор есть на главной странице уровня.</span></button>
     </div>
-    <div class="btnrow" style="margin-top:22px"><a class="btn pink" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener"><svg class="ic"><use href="#i-cart"/></svg>Купить доступ · 30 €</a></div>
+
+    <!-- finale -->
+    <div class="finale bg-yellow grain">
+      <p class="fq" lang="en">If I had started…</p>
+      <p class="fr">Так говорят через год те, кто отложил. Начни сегодня, и <b id="finDate">через 16 недель</b> у тебя будет A1 по карте и своя первая нормальная сценка у бариста.</p>
+      <div class="btnrow">
+        <a class="btn dark" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener"><svg class="ic"><use href="#i-cart"/></svg>Хочу начать · 30 €</a>
+        <a class="btn ghost" style="border-color:#1d1d1d;color:#1d1d1d" href="#myplan"><svg class="ic"><use href="#i-route"/></svg>Ещё раз мой план</a>
+      </div>
+    </div>
   </div>
 </section>
 <div class="buybar" id="buybar" aria-hidden="true"><span>Dias English · 30 € навсегда</span><a class="btn pink" tabindex="-1" href="https://app.lava.top/products/2c950aa0-d8be-4317-8f39-0f9b4016f5da" target="_blank" rel="noopener">Купить</a></div>
@@ -1277,6 +1447,17 @@ img,video,svg{display:block;max-width:100%}
   $$('.flip').forEach(function(f){f.addEventListener('click',function(){var on=f.classList.toggle('on');f.setAttribute('aria-pressed',on?'true':'false')})});
   $$('.tgl[aria-expanded]').forEach(function(t){t.addEventListener('click',function(){t.setAttribute('aria-expanded',t.getAttribute('aria-expanded')==='true'?'false':'true')})});
   var pers=$$('#personas .tgl');
+  /* my plan: dates from the A0-A1 roadmap (6 weeks to A0, ~16 to A1) */
+  var wks=$('#wks');
+  function fdate(d){var now=new Date(),o={day:'numeric',month:'long'};if(d.getFullYear()!==now.getFullYear())o.year='numeric';return d.toLocaleDateString('ru-RU',o).replace(/\s?г\.$/,'')}
+  function planSet(k,anim){if(!wks)return;var t0=new Date();t0.setHours(12,0,0,0);var last='';
+    $$('li',wks).forEach(function(li){var w=+li.getAttribute('data-w'),el=$('.wdate',li);if(!w){el.textContent='сегодня';return}
+      var d=new Date(t0.getTime()+Math.round(w*7*k)*864e5),txt=(k>1?'≈ ':'')+'к '+fdate(d);el.textContent=txt;last=fdate(d);
+      if(anim&&window.gsap&&!matchMedia('(prefers-reduced-motion: reduce)').matches)gsap.fromTo(el,{y:-8,opacity:0},{y:0,opacity:1,duration:.35,delay:w*.02,ease:'power2.out'})});
+    var pe=$('#planEnd'),fd=$('#finDate');if(pe)pe.textContent=(k>1?'примерно к ':'к ')+last;if(fd)fd.textContent=(k>1?'примерно к ':'к ')+last;
+    var tn=$('#tempoNote');if(tn)tn.textContent=k>1?'По 30 минут сроки растягиваются в полтора-два раза. Это нормально, карта та же.':'5 дней в неделю, плюс день практики и день отдыха.'}
+  planSet(1,false);
+  $$('#tempo button').forEach(function(b){b.addEventListener('click',function(){$$('#tempo button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});planSet(+b.getAttribute('data-k'),true)})});
   pers.forEach(function(t){t.addEventListener('click',function(){t.setAttribute('aria-checked',t.getAttribute('aria-checked')==='true'?'false':'true');var n=pers.filter(function(x){return x.getAttribute('aria-checked')==='true'}).length;var m=$('#persMsg');m.textContent=n?('Отмечено '+n+' из 4. Карта Dias English как раз про это.'):'Отметь, что про тебя.'})});
 
   /* ---------- builders ---------- */
@@ -1410,7 +1591,7 @@ img,video,svg{display:block;max-width:100%}
         if(tags.length)tl.fromTo(tags,{y:-170,rotation:function(){return gsap.utils.random(-40,40)},opacity:0},{y:0,rotation:function(i,el){return el.classList.contains('t1')?-7:el.classList.contains('t2')?7:4},opacity:1,duration:1.1,ease:'bounce.out',stagger:.14,immediateRender:true},.15);
         if(px&&v.classList.contains('vis')){tl.add(function(){gsap.to(px,{y:-6,duration:1.4,ease:'sine.inOut',yoyo:true,repeat:-1})})}
       });
-      $$('.route .rc, .vc, .mc, .fact, .card.hov, .flip, .tgl, .vid, .shot, .lv, .stp, .photo, .cy').forEach(function(el){gsap.fromTo(el,{y:30,opacity:0},{y:0,opacity:1,duration:.6,ease:'power2.out',immediateRender:true,scrollTrigger:{trigger:el,start:'top 92%'}})});
+      $$('.route .rc, .vc, .mc, .fact, .card.hov, .flip, .tgl, .vid, .shot, .lv, .stp, .photo, .cy, .phn').forEach(function(el){gsap.fromTo(el,{y:30,opacity:0},{y:0,opacity:1,duration:.6,ease:'power2.out',immediateRender:true,scrollTrigger:{trigger:el,start:'top 92%'}})});
       $$('.h2').forEach(function(h){gsap.fromTo(h,{y:40,opacity:0},{y:0,opacity:1,duration:.8,ease:'power3.out',immediateRender:true,scrollTrigger:{trigger:h,start:'top 88%'}})});
       $$('.scard').forEach(function(c,i){gsap.fromTo(c,{rotation:i%2?4:-4,y:60,opacity:0},{rotation:0,y:0,opacity:1,duration:.8,ease:'power3.out',immediateRender:true,scrollTrigger:{trigger:c,start:'top 90%'}})});
       var track=$('#track'),ticks=$$('.tk',track);
@@ -1424,6 +1605,11 @@ img,video,svg{display:block;max-width:100%}
       gsap.fromTo('#chat .bub',{y:24,opacity:0},{y:0,opacity:1,duration:.5,stagger:.35,ease:'power2.out',immediateRender:true,scrollTrigger:{trigger:'#chat',start:'top 80%'}});
       $$('.count').forEach(function(el){var to=+el.getAttribute('data-to'),o={v:0};gsap.to(o,{v:to,duration:1.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 90%'},onUpdate:function(){el.textContent=Math.round(o.v)}})});
       gsap.fromTo('.cheat li',{x:-20,opacity:0},{x:0,opacity:1,duration:.45,stagger:.1,immediateRender:true,scrollTrigger:{trigger:'.cheat',start:'top 85%'}});
+      $$('.bacard').forEach(function(c,i){gsap.fromTo(c,{y:40,opacity:0,rotation:i?2:-2},{y:0,opacity:1,rotation:0,duration:.7,ease:'power3.out',immediateRender:true,delay:i*.15,scrollTrigger:{trigger:'.ba',start:'top 85%'}});
+        gsap.fromTo($$('.bub',c),{y:20,opacity:0},{y:0,opacity:1,duration:.45,stagger:.4,ease:'power2.out',immediateRender:true,delay:.4+i*1.7,scrollTrigger:{trigger:'.ba',start:'top 75%'}})});
+      if(wks){gsap.fromTo($$('li',wks),{x:-26,opacity:0},{x:0,opacity:1,duration:.45,stagger:.09,ease:'power2.out',immediateRender:true,scrollTrigger:{trigger:wks,start:'top 82%'}});
+        gsap.fromTo('#wkline',{scaleY:0},{scaleY:1,ease:'none',immediateRender:true,scrollTrigger:{trigger:wks,start:'top 70%',end:'bottom 60%',scrub:.5}})}
+      if($('.finale'))gsap.fromTo('.finale .fq',{y:30,opacity:0,rotation:-3},{y:0,opacity:1,rotation:-2,duration:.8,ease:'back.out(1.7)',immediateRender:true,scrollTrigger:{trigger:'.finale',start:'top 80%'}});
       if($('#price'))gsap.fromTo('#price .big',{scale:.6,opacity:0},{scale:1,opacity:1,duration:.8,ease:'back.out(2)',immediateRender:true,scrollTrigger:{trigger:'#price',start:'top 80%'}});
       return function(){clearInterval(cyT)};
     });
